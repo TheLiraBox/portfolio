@@ -9,7 +9,7 @@
 <meta name="claude:search" content="App de convite de aniversário de 10 anos com tema rubro-negro de futebol, com tela de abertura de estádio iluminado e navegação por abas. Mostra contagem regressiva, data, horário e endereço com mapa, botão de agenda, sugestões de presente e confirmação de presença pelo WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aniversário do Bernardo — 10 anos">
-<meta property="og:description" content="13 de janeiro, 19h · Marechal Hermes. Toque para ver o convite e confirmar presença!">
+<meta property="og:description" content="13 de janeiro, 18h30 · Marechal Hermes. Toque para ver o convite e confirmar presença!">
 <meta property="og:image" content="https://thelirabox.com.br/bernardo/estadio.jpg">
 <meta property="og:url" content="https://thelirabox.com.br/bernardo/">
 <link rel="icon" href="bernardo.jpg">
@@ -43,7 +43,7 @@ body.in #splash{opacity:0;visibility:hidden}
 <div id="splash" role="dialog" aria-label="Abertura">
   <small>Você foi convocado para</small>
   <h1>A festa do Bernardo</h1>
-  <p>10 anos · 13 de janeiro · 19h</p>
+  <p>10 anos · 13 de janeiro · 18h30</p>
   <button class="btn" id="enter" type="button">Entrar em campo</button>
 </div>
 
@@ -125,7 +125,7 @@ main{max-width:560px;margin:0 auto;min-height:100%;padding-bottom:calc(var(--tab
     </div>
     <div class="row">
       <svg viewBox="0 0 24 24" fill="none" stroke="#e0162b" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-      <div><small>Horário</small><strong>19h — chegue antes do apito!</strong></div>
+      <div><small>Horário</small><strong>18h30 — chegue antes do apito!</strong></div>
     </div>
     <div class="row">
       <svg viewBox="0 0 24 24" fill="none" stroke="#e0162b" stroke-width="2"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -133,7 +133,7 @@ main{max-width:560px;margin:0 auto;min-height:100%;padding-bottom:calc(var(--tab
     </div>
     <div class="acts">
       <a class="btn b-red" href="https://www.google.com/maps/search/?api=1&query=Rua%20Aur%C3%A9lio%20Valporto%2C%20261%2C%20Marechal%20Hermes%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener">Abrir no mapa</a>
-      <a class="btn b-wht" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Anivers%C3%A1rio%20do%20Bernardo%20%E2%80%94%2010%20anos&dates=20270113T220000Z/20270114T020000Z&location=Rua%20Aur%C3%A9lio%20Valporto%2C%20261%2C%20Marechal%20Hermes%2C%20Rio%20de%20Janeiro&details=Festa%20de%2010%20anos%20do%20Bernardo%20%E2%80%94%20tema%20rubro-negro!" target="_blank" rel="noopener">Salvar na agenda</a>
+      <a class="btn b-wht" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Anivers%C3%A1rio%20do%20Bernardo%20%E2%80%94%2010%20anos&dates=20270113T213000Z/20270114T013000Z&location=Rua%20Aur%C3%A9lio%20Valporto%2C%20261%2C%20Marechal%20Hermes%2C%20Rio%20de%20Janeiro&details=Festa%20de%2010%20anos%20do%20Bernardo%20%E2%80%94%20tema%20rubro-negro!" target="_blank" rel="noopener">Salvar na agenda</a>
     </div>
   </div>
   <div class="strip"></div>
@@ -247,7 +247,7 @@ textarea{min-height:80px;resize:vertical}
     try { sessionStorage.setItem('bn-in','1'); } catch {}
   });
 
-  const party = new Date('2027-01-13T19:00:00-03:00').getTime();
+  const party = new Date('2027-01-13T18:30:00-03:00').getTime();
   const pad = n => String(n).padStart(2,'0');
   const tick = () => {
     let t = Math.max(0, party - Date.now());
@@ -268,7 +268,7 @@ textarea{min-height:80px;resize:vertical}
     const a = Math.max(0, parseInt($('adultos').value)||0), c = Math.max(0, parseInt($('criancas').value)||0);
     const rec = $('recado').value.trim();
     let s = vai
-      ? `Oi! Aqui é ${nome}. Confirmo presença no aniversário de 10 anos do Bernardo (13/01, 19h)! Seremos ${a} adulto${a===1?'':'s'} e ${c} criança${c===1?'':'s'}.`
+      ? `Oi! Aqui é ${nome}. Confirmo presença no aniversário de 10 anos do Bernardo (13/01, 18h30)! Seremos ${a} adulto${a===1?'':'s'} e ${c} criança${c===1?'':'s'}.`
       : `Oi! Aqui é ${nome}. Infelizmente não vou conseguir ir ao aniversário do Bernardo, mas desejo um dia incrível pra ele!`;
     if (rec) s += `\nRecado: ${rec}`;
     return s;
